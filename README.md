@@ -1,0 +1,2 @@
+# ADAPTIVE-MULTI-TASK-PREDICTION-SYSTEM-USING-HYBRID-FEATURE-SELECTION-AND-EXPLAINABLE-AI
+The Adaptive Multi-Task Prediction System is an intelligent, domain-independent machine learning framework designed to automate predictive analytics for multiple types of structured datasets. The main objective of this project is to simplify machine learning processes by reducing manual intervention and improving prediction transparency.
